@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ExitDoor : MonoBehaviour
 {
@@ -12,6 +13,7 @@ public class ExitDoor : MonoBehaviour
             {
                 Debug.Log("Дверь открыта!");
                 gameObject.SetActive(false);
+                SceneManager.LoadScene("EndOfDemo");
             }
             else
             {
